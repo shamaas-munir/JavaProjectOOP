@@ -1,0 +1,24 @@
+MCQ
+Which keyword is used for inheritance in Java?
+extends
+this
+super
+implements
+MCQ
+Which data structure follows FIFO principle?
+queue
+stack
+tree
+graph
+TF
+Java is a platform independent language.
+true
+MCQ
+What is the capital of France?
+Paris
+Berlin
+Madrid
+Rome
+TF
+A stack works on FIFO principle.
+false
